@@ -61,3 +61,35 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 =======
 # AI-BASED-CAREER-RECOMENDATIONS
 >>>>>>> b0e4438905705ef4f149b801e68a31f17d826409
+# AI Career Recommender System
+
+Sistem rekomendasi karir berbasis AI menggunakan analisis:
+- Minat (RIASEC)
+- Kepribadian (MBTI/Big Five)
+- Skill (self-assessment)
+
+Dataset yang digunakan:
+Kaggle – AI Based Career Recommendation System
+
+## Tujuan
+Memberikan rekomendasi karir dengan persentase kecocokan berdasarkan perhitungan:
+
+## Struktur Project
+
+## Cara Menjalankan
+1. Aktifkan virtual environment
+
+2. Install dependencies
+
+3. Jalankan preprocessing
+
+4. Train model
+
+5. Gunakan untuk prediksi
+
+## Pengembangan Berikutnya
+- Integrasi ke website (Flask/Streamlit)
+- Visualisasi hasil rekomendasi
+- Sistem kuisioner RIASEC otomatis
+
+
